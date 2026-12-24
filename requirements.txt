@@ -3,3 +3,4 @@ openai>=1.50
 python-dotenv>=1.0
 numpy>=1.26
 pypdf>=5.0
+requests>=2.31
